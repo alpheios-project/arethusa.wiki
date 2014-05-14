@@ -89,19 +89,19 @@ Note that, of this information, everything supplied in the info output is docume
 
 At a general level, on the Perseids side we want to control some aspects of the Arethusa config that is not _document_ specific, but which might be document _state_ specific. I.e. in general how the app looks and functions .  In terms of the arethusa config files this might be:
 
-    * which state retrievers 
-    * which main view template
-    * which plugins  (but not which retrievers and not which templates or attributes)
+* which state retrievers 
+* which main view template
+* which plugins  (but not which retrievers and not which templates or attributes)
 
 We then might want to configure _default_ plugin behavior per language and document _state_, and even per user or user role, which could include:
 
-    * which retrievers the plugin uses 
-    * templates and/or attributes 
+* which retrievers the plugin uses 
+* templates and/or attributes 
 
 And then at the document level (i.e. the point of user/browser interaction with Arethusa):
 
-    * overrides to default plugin retrievers, templates and attributes
-    * document-specific URIs for HEAD, GET, POST, PATCH, DELETE
+* overrides to default plugin retrievers, templates and attributes
+* document-specific URIs for HEAD, GET, POST, PATCH, DELETE
 
 So, the question then is where does the responsibility lie for merging these configurations?  I think ideally we would want back-end services to have to know as little as possible about the inner details of Arethusa config, so that if things change, the impact can be localized to Arethusa as much as possible.
 
