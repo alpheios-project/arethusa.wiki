@@ -1,4 +1,4 @@
-First some comments on RESTful APIs and routes:
+First some general comments on RESTful APIs and routes:
 
 I think all retrieval/storage should follow RESTful/clean url design principles, and avoid query params as much as possible. Similarly, the assumption should be that back-end services themselves will be providing URLs that adhere to these principles.  (That's not to say that Perseids does this fully currently, but if we're designing from scratch we should design right...)
 
@@ -22,14 +22,17 @@ And information about resources related to the requested resource should be supp
 
 Second, configuration must be both at the plugin and the document level and it might make sense to separate these out.  Particularly because I think back-end services might use pre-configured templates for app config, but then need to specify per-document config for things like additional services, tag sets, etc.
 
-Also, some subsets of the configuration, such as named tag sets, might themselves be templated (this may be just another way of stating the above though). Ultimately I think we want a system that can support cascading configuration templates.
+Also, some subsets of the configuration, such as named tag sets, might themselves be templated (this may be just another way of stating the above though). Ultimately I think we want a system that can support cascading configuration templates.  (I'm having some nightmares here about old Ovid .ini configuration files though...)
 
-Finally, some or all document-level config, if do be done in truly RESTful style, should probably be via link relations in responses to GET requests.  I think (but am not sure) this means that we might want to be able to address configuration settings themselves via URIs.
+Finally, some or all document-level config, if do be done in truly RESTful style, should probably be via link relations in responses to GET requests.  
 
-For concrete use cases, we can look at what we currently support with 2 separate editor integrations in Perseids: the Treebank Editor and the OA Annotation Editor. 
+I think (but am not sure) this means that we might want to be able to address configuration settings themselves via URIs.  
 
-## Current Perseids Integration Scenarios
-### Use Case 1 :  Treebank Editor / Perseids Integration (Existing implementation)
+## Current Perseids Integration Scenarios (i.e. Existing non-Arethusa integrations) 
+
+For concrete use cases, maybe we can look at what we currently support with 2 separate editor integrations in Perseids: the Treebank Editor and the OA Annotation Editor.
+
+### Use Case 1 :  Treebank Editor / Perseids Integration 
 
 Perseids is configured with 2 separate urls to the treebank editor:
 
@@ -55,7 +58,7 @@ On its side, Alpheios is configured with templated URLS and meta tags, into whic
 
 Note that, of this information, everything supplied in the info output is document-specific.
 
-### Use Case  2 : Annotation Editor / Perseids Integration (Existing Implementation)
+### Use Case  2 : Annotation Editor / Perseids Integration 
 
 Perseids is configured with 2 separate urls to the annotation editor:
 
@@ -82,15 +85,15 @@ On its side, the Annotation Editor is configured with templated URLS and meta ta
 
 Note that, of this information, everything supplied in the info output is document-specific.
 
-## Possible Arethusa Integration Scenarios
+## Perseids/Arethusa Integration Scenarios
 
-At a general level, on the Perseids side we want to control some aspects of the Arethusa config that is not _document_ specific, but which might be user role or document _state_ specific. I.e. in general how the app looks and functions .  In terms of the arethusa config files this might be:
+At a general level, on the Perseids side we want to control some aspects of the Arethusa config that is not _document_ specific, but which might be document _state_ specific. I.e. in general how the app looks and functions .  In terms of the arethusa config files this might be:
 
     * which state retrievers 
     * which main view template
     * which plugins  (but not which retrievers and not which templates or attributes)
 
-We then might want to configure _default_ plugin behavior per language and document _state_ which could include:
+We then might want to configure _default_ plugin behavior per language and document _state_, and even per user or user role, which could include:
 
     * which retrievers the plugin uses 
     * templates and/or attributes 
@@ -100,9 +103,15 @@ And then at the document level (i.e. the point of user/browser interaction with 
     * overrides to default plugin retrievers, templates and attributes
     * document-specific URIs for HEAD, GET, POST, PATCH, DELETE
 
+So, the question then is where does the responsibility lie for merging these configurations?  I think ideally we would want back-end services to have to know as little as possible about the inner details of Arethusa config, so that if things change, the impact can be localized to Arethusa as much as possible.
+
+I think having Arethusa provide a UI to create and edit these configuration files goes a long way towards addressing this, but am not sure it is fully sufficient.  For example, I think we still need to keep a separation between app-level configuration and user-level configuration, that doesn't result in a single merged conf file, because app-level settings could change, and it would be a serious pain to have to proliferate those changes through all the individual user-specific configs.
+
+And then we still need to be able to provide app-instance (i.e. document-level) overrides, ideally? via link tags in the GET response, as mentioned above.
+
 
 ### Use Case 1b: Arethusa/Perseids Treebank Editor Integration
 
-
+Sorry... ran out of steam here....
 
 
