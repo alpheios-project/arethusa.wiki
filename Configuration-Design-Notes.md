@@ -1,8 +1,8 @@
 First some comments on RESTful APIs and routes:
 
-I think all retrieval/storage should follow RESTful/clean url design principles, and avoid params as much as possible. Similarly, the assumption should be that back-end services themselves will be providing URLs that adhere to these principles.  (That's not to say that Perseids does this fully currently, but if we're designing from scratch we should design right...)
+I think all retrieval/storage should follow RESTful/clean url design principles, and avoid query params as much as possible. Similarly, the assumption should be that back-end services themselves will be providing URLs that adhere to these principles.  (That's not to say that Perseids does this fully currently, but if we're designing from scratch we should design right...)
 
-So, we should have configuration settings for back-end services that correspond to HTTP
+So storage/retrieval requests should generally correspond to HTTP requests:
 
 GET
 
@@ -18,14 +18,17 @@ HEAD
 
 DELETE
 
-And information about resources related to the requested resource should be supplied by the back-end service in link tags.
+And information about resources related to the requested resource should be supplied by the back-end service responses via link tags.
 
 Second, configuration must be both at the plugin and the document level and it might make sense to separate these out.  Particularly because I think back-end services might use pre-configured templates for app config, but then need to specify per-document config for things like additional services, tag sets, etc.
 
 Also, some subsets of the configuration, such as named tag sets, might themselves be templated (this may be just another way of stating the above though). Ultimately I think we want a system that can support cascading configuration templates.
 
+Finally, some or all document-level config, if do be done in truly RESTful style, should probably be via link relations in responses to GET requests.  I think (but am not sure) this means that we might want to be able to address configuration settings themselves via URIs.
+
 For concrete use cases, we can look at what we currently support with 2 separate editor integrations in Perseids: the Treebank Editor and the OA Annotation Editor. 
 
+## Current Perseids Integration Scenarios
 ### Use Case 1 :  Treebank Editor / Perseids Integration (Existing implementation)
 
 Perseids is configured with 2 separate urls to the treebank editor:
@@ -79,19 +82,27 @@ On its side, the Annotation Editor is configured with templated URLS and meta ta
 
 Note that, of this information, everything supplied in the info output is document-specific.
 
+## Possible Arethusa Integration Scenarios
 
-So, let's think about what these look might look like in a Perseids/Arethusa integration
+At a general level, on the Perseids side we want to control some aspects of the Arethusa config that is not _document_ specific, but which might be user role or document _state_ specific. I.e. in general how the app looks and functions .  In terms of the arethusa config files this might be:
+
+    * which state retrievers 
+    * which main view template
+    * which plugins  (but not which retrievers and not which templates or attributes)
+
+We then might want to configure _default_ plugin behavior per language and document _state_ which could include:
+
+    * which retrievers the plugin uses 
+    * templates and/or attributes 
+
+And then at the document level (i.e. the point of user/browser interaction with Arethusa):
+
+    * overrides to default plugin retrievers, templates and attributes
+    * document-specific URIs for HEAD, GET, POST, PATCH, DELETE
+
 
 ### Use Case 1b: Arethusa/Perseids Treebank Editor Integration
 
 
-
-### Other Comments
-What is being kept/managed on the Perseids side:
-
-- annotation documents
-- configuration files
-- annotation templates
-- gold standards
 
 
