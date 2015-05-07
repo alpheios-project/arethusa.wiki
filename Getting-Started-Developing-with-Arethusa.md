@@ -53,13 +53,16 @@ The other template files in ```templates/arethusa.comments``` are templates for 
 
 Always use state object for CRUD operations on tokens
 
-## Base Dependencies 
-* AngularJS 
-* Foundation CSS
-
 ## Resources
 
-* Arethua's NG-Docs  http://localhost:8081/docs
+* Arethua's Docs  
+    * these are still unfinished, but available at the /docs route in running code (e.g. http://localhost:8081/docs on a local dev instance)
+    * another useful resource is the start on a plugin developers guide, available docs/#/plugin_guide/00_temp
+* [Angular documentation](https://docs.angularjs.org/api)
+* [Foundation CSS documentation] (http://foundation.zurb.com/docs/)
+* [Foundation Icons CSS documentation](http://foundation.zurb.com/icon-fonts.html)
+
+
 
 
 
