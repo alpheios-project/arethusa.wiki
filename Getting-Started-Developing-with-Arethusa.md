@@ -1,4 +1,4 @@
-First, start with a stable release. Master contains work that hasn't been fully tested, and some of which might be broken, so starting with a tagged release is probably best.
+First, when just learning the code, it's best to start with a stable tagged release. The Master branch may contain work that hasn't been fully tested, and some of which might be broken.
 
 Next, it's good to understand that all of Arethusa is designed around some key concepts:
 
@@ -6,7 +6,7 @@ Next, it's good to understand that all of Arethusa is designed around some key c
 * plugins
 * retrievers
 * persisters
-* state
+* state and tokens
 
 One way to understand these without being overwhelmed by complexity is to look at an existing plugin and think about how to use it as a base for another.  The [Comments Plugin](https://github.com/latin-language-toolkit/arethusa/blob/master/app/js/arethusa.comments.js) is a relatively simple one to start with.
 
@@ -49,7 +49,7 @@ The other template files in ```templates/arethusa.comments``` are templates for 
 
 ## Persisters
 
-## State
+## State and Tokens
 
 Always use state object for CRUD operations on tokens
 
