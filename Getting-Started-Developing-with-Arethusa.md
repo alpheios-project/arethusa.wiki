@@ -68,7 +68,7 @@ Always use state object for CRUD operations on tokens
     * [Angular Foundation](http://pineconellc.github.io/angular-foundation/)
     * [Foundation CSS documentation] (http://foundation.zurb.com/docs/)
     * [Foundation Icons CSS documentation](http://foundation.zurb.com/icon-fonts.html)
-
+* For a general introduction to the functionality, see the screencasts available on the [Perseids Project YouTube channel](https://www.youtube.com/channel/UCQoVVobIY_92sI01Oahn-Ow)
 
 
 
