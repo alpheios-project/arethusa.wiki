@@ -58,7 +58,12 @@ Always use state object for CRUD operations on tokens
 * Arethua's Docs  
     * these are still unfinished, but available at the /docs route in running code (e.g. http://localhost:8081/docs on a local dev instance)
     * another useful resource is the start on a plugin developers guide, available docs/#/plugin_guide/00_temp
-* [Angular documentation](https://docs.angularjs.org/api)
+* Angular
+    * [Angular core documentation](https://docs.angularjs.org/api)
+    * 3rd party Tutorials
+        * [13 Step guide to modularization](https://blog.safaribooksonline.com/2014/03/27/13-step-guide-angularjs-modularization/)
+        * [Modularity and AngularJS](https://medium.com/@lucalanca/modularity-and-angularjs-454e457c6df)
+        * [AngularJS : Where are my models ?](http://blog.overnetcity.com/2014/03/15/angularjs-models-donnees-model-data/)
 * Foundation
     * [Angular Foundation](http://pineconellc.github.io/angular-foundation/)
     * [Foundation CSS documentation] (http://foundation.zurb.com/docs/)
