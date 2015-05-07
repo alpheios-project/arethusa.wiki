@@ -59,8 +59,10 @@ Always use state object for CRUD operations on tokens
     * these are still unfinished, but available at the /docs route in running code (e.g. http://localhost:8081/docs on a local dev instance)
     * another useful resource is the start on a plugin developers guide, available docs/#/plugin_guide/00_temp
 * [Angular documentation](https://docs.angularjs.org/api)
-* [Foundation CSS documentation] (http://foundation.zurb.com/docs/)
-* [Foundation Icons CSS documentation](http://foundation.zurb.com/icon-fonts.html)
+* Foundation
+    * [Angular Foundation](http://pineconellc.github.io/angular-foundation/)
+    * [Foundation CSS documentation] (http://foundation.zurb.com/docs/)
+    * [Foundation Icons CSS documentation](http://foundation.zurb.com/icon-fonts.html)
 
 
 
