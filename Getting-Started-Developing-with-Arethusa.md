@@ -45,6 +45,10 @@ If we look at ```app/js/arethusa.comments/comments.js``` we see that is has 2 de
 
 The other template files in ```templates/arethusa.comments``` are templates for specific directives used within the comments plugin.
 
+### Modules
+
+The modules in Arethuse are all just thin wrappers that set up the namespace and dependencies for the plugin. All of the business logic code for a plugin resides in the services and directives.
+
 ## Retrievers
 
 ## Persisters
