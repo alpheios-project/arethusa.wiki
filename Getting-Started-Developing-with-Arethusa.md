@@ -49,6 +49,10 @@ The other template files in ```templates/arethusa.comments``` are templates for 
 
 The modules in Arethuse are all just thin wrappers that set up the namespace and dependencies for the plugin. All of the business logic code for a plugin resides in the services and directives.
 
+### Services
+
+### Directives
+
 ## Retrievers
 
 ## Persisters
