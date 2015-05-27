@@ -97,6 +97,9 @@ keyCapture.initCaptures(function(kC) {
       };
     });
 ```
+
+The plugin then just needs to define the callback function that responds when the use presses the specified key combination.
+
 ## Retrievers
 ![retriever and persister concept](https://camo.githubusercontent.com/4c62e18f45ce34e4345860a22031f651b6bc52a4/687474703a2f2f7777772e676c696666792e636f6d2f676f2f7075626c6973682f696d6167652f383131323339312f4c2e706e67)
 ## Persisters
