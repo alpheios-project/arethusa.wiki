@@ -61,7 +61,7 @@ The modules in Arethuse are all just thin wrappers that set up the namespace and
 
 ### Directives
 
-## User Specific Configuration
+### User Settings
 
 User specific configuration for a plugin is managed via the settings object of the plugin, and should be set using the `arethusa.util.commons#setting` method.
 
