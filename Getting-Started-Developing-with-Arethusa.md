@@ -84,7 +84,19 @@ e.g.
 
 The `arethusa.core.pluginSetting` directive is normally responsible for persisting plugin-level setting changes made through the UI to the user preferences stored in the browser cache. The  arethusa.core.globalSettings` object is responsible for application-wide settings.
 
+### Keyboard Shortcuts
 
+The `keyCapture` service handles the keyboard shortcuts for Arethusa's plugins.  A plugin can add shortcut keys to the application by calling the ```keyCapture.initCaptures``` method
+
+```
+keyCapture.initCaptures(function(kC) {
+      return {
+        myplugin: [
+          kC.create('myKeyName', myCallbackFunction, 'ctrl-K')
+        ]
+      };
+    });
+```
 ## Retrievers
 ![retriever and persister concept](https://camo.githubusercontent.com/4c62e18f45ce34e4345860a22031f651b6bc52a4/687474703a2f2f7777772e676c696666792e636f6d2f676f2f7075626c6973682f696d6167652f383131323339312f4c2e706e67)
 ## Persisters
