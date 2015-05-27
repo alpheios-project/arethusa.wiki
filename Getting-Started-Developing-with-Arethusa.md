@@ -45,6 +45,13 @@ Plugins are made up of:
 * services
 * directives
 
+and Arethusa offers alot of common functionality that is available to a plugin:
+
+* user settings
+* keyboard shortcuts
+* history (undo/redo)
+* ...
+
 ### Templates
 
 Templates live in ```app/templates/<pluginname>``` and provide the skeleton UI for the plugin.  The base template for a plugin can be defined in the configuration, although most have a default path configured in the plugin service code in the ```defaultConf``` method.    
