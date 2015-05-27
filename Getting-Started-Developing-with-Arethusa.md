@@ -1,5 +1,13 @@
 First, when just learning the code, it's best to start with a stable tagged release. The Master branch may contain work that hasn't been fully tested, and some of which might be broken.
 
+Second, essential debugging tips:
+
+1. Before starting your dev enviroment (with the `grunt reloading-server` command), do `export DEV=1`. This causes the non-minified code to be loaded in the browser's debugging console.
+
+2. You can insert `debugger` statements into the code to initiate breakpoints when the browser's debugging console is open (but only works if `DEV=1` is sent in your environment per previous tip).
+
+3. To access the state object in the browser console (e.g. at a breakpoint), you can enter the following: `angular.element(document.body).injector().get("state")`
+
 Next, it's good to understand that all of Arethusa is designed around some key concepts:
 
 * configurability
