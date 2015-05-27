@@ -61,6 +61,23 @@ The modules in Arethuse are all just thin wrappers that set up the namespace and
 
 ### Directives
 
+## User Specific Configuration
+
+User specific configuration for a plugin is managed via the settings object of the plugin, and should be set using the `arethusa.util.commons#setting` method.
+
+(Whether or not arethusa will obey this for a plugin is determined by the way the plugin is instantiated - the with-settings attribute on the plugin directive must be set to true, e.g. see ``arethusa_tabs.html``)
+
+e.g.
+
+```
+ this.settings = [
+      commons.setting('User Friendly Name', 'internalVariable')
+    ];
+```
+
+The `arethusa.core.pluginSetting` directive is normally responsible for persisting plugin-level setting changes made through the UI to the user preferences stored in the browser cache. The  arethusa.core.globalSettings` object is responsible for application-wide settings.
+
+
 ## Retrievers
 ![retriever and persister concept](https://camo.githubusercontent.com/4c62e18f45ce34e4345860a22031f651b6bc52a4/687474703a2f2f7777772e676c696666792e636f6d2f676f2f7075626c6973682f696d6167652f383131323339312f4c2e706e67)
 ## Persisters
