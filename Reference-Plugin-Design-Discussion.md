@@ -19,7 +19,7 @@ A very basic workflow might be the following:
 
 The Open Annotation Plugin would be responsible for generating a properly formatted Open Annotation. In turn, it would delegate to other plugins to generate the specific URIs and/or Selectors for the target and body, and user and other provenance data for the annotation. 
 
-A more advanced workflow combining multiple plugins, using automated parsing/identification of places in the text
+A more advanced workflow, using automated parsing/identification of places in the text:
 
 1. User loads a text to treebank in Arethusa
 2. Reference Plugin calls a Place Retriever passing it all the words in the current sentence 
