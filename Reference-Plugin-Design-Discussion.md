@@ -2,7 +2,7 @@ Background: [Text Reuse User Stories](https://docs.google.com/spreadsheets/d/16Y
 
 The main one we are dealing with for this plugin is "identify named-entities (people and places)"
 
-The data model we want to support for persistence of such annotations is the [Open Annotation(http://openannotation.org) data model
+The data model we want to support for persistence of such annotations is the [Open Annotation](http://openannotation.org) data model
 
 Examples of annotations of this type using this model are can be found [here](http://www.perseids.org/apps/joth/places?urn=urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1)
 
