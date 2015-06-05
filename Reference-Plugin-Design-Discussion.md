@@ -26,7 +26,7 @@ A more advanced workflow, using automated parsing/identification of places in th
 3. Place Retriever returns the Pleiades URI for Troiae 
 4. Reference plugin adds the URI to the token state for Troiae
 5. User clicks on reference tab
-6. Reference tab shows pre-populated URI for Troiae (maybe with additional description information retrieved from an Ajax call to the Pleiades URI)
+6. Reference tab shows pre-populated URI for Troiae (maybe with additional description information retrieved from an Ajax call to the Pleiades URI) (and an option to supply a new one)
 7. Clicks a checkbox next to the URI to indicate that it is correct
 8. Reference plugin calls Open Annotation plugin to create the annotation
 9. Reference plugin calls persister to save the annotation
