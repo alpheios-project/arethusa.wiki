@@ -14,4 +14,9 @@ After the initial analyses are loaded, `morph.loadToken` calls `morph.getExterna
 
 The morph plugin also adds a handler to list to state's `tokenAdded` event, to listen for new tokens added to the loaded document. This adds a new `morph.Forms` object, keyed by the internal token id, to the morph plugin's `analyses` object, with the flag `analyzed` set to false. The `morph.loadToken` method is then called to kick off the population of the morphology for the token.
 
+The diagram below shows how the interactions of `origin` of a morphological form with different retrievers or user actions cause changes of this value.
+
+
+![Morph origin](https://cloud.githubusercontent.com/assets/2123396/9270956/194ba358-4276-11e5-93c5-f3d0600615dc.jpg)
+
 
