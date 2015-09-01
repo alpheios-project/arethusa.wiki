@@ -19,6 +19,10 @@ A very basic workflow might be the following:
 
 The Open Annotation Plugin would be responsible for generating a properly formatted Open Annotation. In turn, it would delegate to other plugins to generate the specific URIs and/or Selectors for the target and body, and user and other provenance data for the annotation. 
 
+Potential sequence of interactions on the save:
+
+![](http://www.gliffy.com/go/publish/image/8816911/L.png)
+
 A more advanced workflow, using automated parsing/identification of places in the text:
 
 1. User loads a text to treebank in Arethusa
