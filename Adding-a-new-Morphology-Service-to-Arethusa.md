@@ -12,7 +12,8 @@ If your engine is only available as a local executable, then you can either writ
 
 Once the engine is available in the Morphology Service, triggering its use in Arethusa will also require some Arethusa configuration changes:
 
-  1. a new morphological attributes file which describes how the morphological data returned by the morphology engine should be mapped to the treebank postag attribute for your language. See the [example for latin](https://github.com/alpheios-project/arethusa-configs/blob/master/configs/arethusa.morph/lat_attributes.json)
+  1. a new morphological attributes file which describes how the morphological data returned by the morphology engine should be mapped to the treebank postag attribute for your language. See the [example for latin](https://github.com/alpheios-project/arethusa-configs/blob/master/configs/arethusa.morph/lat_attributes.json).
+      1. this [issue](https://github.com/perseids-project/perseids_docs/issues/237) contains some additional information on working with these attribute files.
   1. a new config file which links the attributes to the morphology engine, defined as a new named resource. See the [example for latin](https://github.com/alpheios-project/arethusa-configs/blob/master/configs/aldt2lat.json) 
   1. a new route with the name of the engine added to the [resources.json](https://github.com/alpheios-project/arethusa/blob/master/app/static/configs/resources/perseids.json) config file.
 
