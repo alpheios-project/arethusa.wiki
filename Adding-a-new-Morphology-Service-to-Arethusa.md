@@ -1,6 +1,6 @@
 There are a few different approaches you can take to adding support for a new Morphology engine to Arethusa.
 
-##As a new remote plugin for the Tufts Morphology Service
+##As a new remote engine for the Tufts Morphology Service
 
 The [Tufts Morphology Service](http://sites.tufts.edu/perseusupdates/2012/11/01/morphology-service-beta/) integration with Arethusa is implemented through the [BSPMorphRetriever](https://github.com/alpheios-project/arethusa/blob/master/app/js/arethusa.morph/bsp_morph_retriever.js) plugin.  The Tufts Morphology Service is designed to be able to aggregate access to multiple morphology engines under a [common interface](https://wikihub.berkeley.edu/display/pbamboo/Morphological+Analysis+Service+Contract+Description+-+v1.1.1). The BSPMorphRetriever knows how to interact with the Morphology Service API by sending it a word to parse and translating the response into annotations on tokens.
 
