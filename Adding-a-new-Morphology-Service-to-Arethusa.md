@@ -26,7 +26,8 @@ The Arethusa configuration steps to use your engine are the same as for the abov
 ## A new Retriever Plugin for Arethusa
 If you don't want to map your morphological output to the Alpheios schema, or to implement the Morphology Service API, you can write a new morphological retriever for Arethusa.  See [Getting Started with Developing for Arethusa](https://github.com/alpheios-project/arethusa/wiki/Getting-Started-Developing-with-Arethusa) for more information on how to develop a new plugin for Arethusa.
 
-
+# Related Documentation
+[Morphology Service Setup](https://github.com/perseids-project/perseids_docs/wiki/Morphology-Service-Setup)
 
 
  
