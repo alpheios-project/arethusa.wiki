@@ -124,6 +124,12 @@ Always use state object for CRUD operations on tokens
     * [Foundation CSS documentation] (http://foundation.zurb.com/docs/)
     * [Foundation Icons CSS documentation](http://foundation.zurb.com/icon-fonts.html)
 * For a general introduction to the functionality, see the screencasts available on the [Perseids Project YouTube channel](https://www.youtube.com/channel/UCQoVVobIY_92sI01Oahn-Ow)
+* Developer code reviews
+    * http://www.youtube.com/watch?v=CF3eQiAyWGk
+    * https://www.youtube.com/edit?o=U&video_id=aJ7-YqBU8J8
+    * https://www.youtube.com/edit?o=U&video_id=rsz5BAFxsvM
+    * https://www.youtube.com/edit?o=U&video_id=yRYgO6fV5wE
+    * https://www.youtube.com/edit?o=U&video_id=VqCVX6pVpJc
 
 
 
