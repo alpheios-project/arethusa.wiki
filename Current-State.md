@@ -1,1 +1,0 @@
-### Arethusa's current state of development
