@@ -10,3 +10,5 @@ __For Users__, it can be simpler to start with the [instructions for using on th
 
 __Looking to Customize?__, see [[Adding-a-new-Morphology-Service-to-Arethusa]] and [[Creating-a-Morphological-Attribute-Configuration-File]]
 
+__Want to start playing quickly?__ try the [Vagrant setup](https://github.com/alpheios-project/arethusa-vagrant)
+
