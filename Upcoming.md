@@ -1,1 +1,0 @@
-### Upcoming challenges and opportunities
