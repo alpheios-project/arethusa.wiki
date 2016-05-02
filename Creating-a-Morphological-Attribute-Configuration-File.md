@@ -1,5 +1,7 @@
 This walks through the steps needed to create a morphological attribute configuration file for Arethusa. These files configure how morphological attributes for a given annotation format and language are represented by Arethusa in the state it maintains for the tokens as users annotate a document using that format and language.
 
+(To have a simple setup of Arethusa to test your config file changes, see [http://github.com/alpheios-project/arethusa-vagrant](http://github.com/alpheios-project/arethusa-vagrant))
+
 They also describe how to map the results of one or more morphological parsers to these morphological attributes so that the output of a parser can be automatically applied to tokens loaded in the annotation environment.
 
 Example Arethusa morphological attribute configuration files can be found at (https://github.com/alpheios-project/arethusa-configs/tree/master/configs/arethusa.morph).
