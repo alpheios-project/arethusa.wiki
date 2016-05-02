@@ -1,4 +1,4 @@
-### Welcome to Arethusa!
+### Welcome to the Arethusa Wiki
 
 Documentation is a work-in-progress, please bear with us as we get more organized.
 
