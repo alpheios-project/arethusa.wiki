@@ -8,5 +8,5 @@ You can build the code documentation using the `grunt ngdocs` task.  Or you can 
 
 __For Users__, it can be simpler to start with the [instructions for using on the Perseids platform](http://sites.tufts.edu/perseids/instructions/treebanking-instructions/)
 
-
+__Looking to Customize?__, see [[Adding-a-new-Morphology-Service-to-Arethusa]] and [[Creating-a-Morphological-Attribute-Configuration-File]]
 
